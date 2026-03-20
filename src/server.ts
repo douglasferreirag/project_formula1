@@ -4,32 +4,73 @@ const server = fastify({logger: true});
 
 const teams = [
 
-        { 
+    { 
+        id: 1,
+        name: "Ferrari",
+        base: "Maranello, Italy"
+    },
 
-            id: 1,
-            name: "Ferrari",
-            base: "Maranello, Italy"
+    { 
+        id: 2,
+        name: "McLaren",
+        base: "Woking, United Kingdom"
+    },
 
-        },
+    { 
+        id: 3,
+        name: "Oracle Red Bull Racing",
+        base: "Milton Keynes, United Kingdom"
+    },
 
-        { 
+    { 
+        id: 4,
+        name: "Mercedes-AMG Petronas",
+        base: "Brackley, United Kingdom"
+    },
 
-            id: 2,
-            name: "McLaren",
-            base: "Woking, United Kingdom"
+    { 
+        id: 5,
+        name: "Aston Martin Aramco",
+        base: "Silverstone, United Kingdom"
+    },
 
-        },
+    { 
+        id: 6,
+        name: "BWT Alpine F1 Team",
+        base: "Enstone, United Kingdom"
+    },
 
-        { 
+    { 
+        id: 7,
+        name: "Williams Racing",
+        base: "Grove, United Kingdom"
+    },
 
-            id: 3,
-            name: "Oracle Red Bull Racing",
-            base: "Milton Keynes, United Kingdom"
+    { 
+        id: 8,
+        name: "Haas F1 Team",
+        base: "Kannapolis, United States"
+    },
 
-        }
+    { 
+        id: 9,
+        name: "Visa Cash App Racing Bulls",
+        base: "Faenza, Italy"
+    },
 
+    { 
+        id: 10,
+        name: "Audi F1 Team",
+        base: "Hinwil, Switzerland"
+    },
 
-    ];
+    { 
+        id: 11,
+        name: "Cadillac F1 Team",
+        base: "United States"
+    }
+
+];
 
 const drivers = [
 
