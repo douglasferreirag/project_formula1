@@ -1,6 +1,16 @@
 import fastify from "fastify";
+import cors from "@fastify/cors";
 
 const server = fastify({logger: true});
+
+// associar o cors ao servidor.
+
+server.register(cors,{
+
+    origin: "*",
+    
+
+});
 
 const teams = [
 
